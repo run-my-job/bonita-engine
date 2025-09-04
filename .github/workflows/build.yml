@@ -1,14 +1,9 @@
 name: Build Bonita Community
-on:
-  push:
-    branches:
-      - dev
-  pull_request:
-    types: [opened, synchronize, reopened]
+on: push
 jobs:
   build:
     name: Build Bonita Community
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
 
       - uses: actions/checkout@v4
